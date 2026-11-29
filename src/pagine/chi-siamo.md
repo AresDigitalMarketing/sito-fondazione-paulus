@@ -1,6 +1,6 @@
 ---
 title: Chi siamo
-sottotitolo: Una fondazione della Diocesi di Pozzuoli impegnata nella prevenzione dell’usura e nel sostegno alle famiglie e alle microimprese in difficoltà economica.
+sottotitolo: Una fondazione della Diocesi di Pozzuoli impegnata nella prevenzione dell’usura e nel sostegno alle famiglie e alle microimprese in difficoltà economica
 organi:
   - titolo: Fondatore
     voci:

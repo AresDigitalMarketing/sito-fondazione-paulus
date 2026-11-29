@@ -1,7 +1,7 @@
 ---
 classe_galleria: documenti-a4
 title: "Legge 4 agosto 2017, n. 124"
-sottotitolo: Obblighi di trasparenza sulle sovvenzioni e i contributi pubblici ricevuti (art. 1, commi 125-129).
+sottotitolo: Obblighi di trasparenza sulle sovvenzioni e i contributi pubblici ricevuti (art. 1, commi 125-129)
 galleria:
   - /uploads/legge-124/legge-124-anno-2025.jpg
   - /uploads/legge-124/legge-124-anno-2021.jpg

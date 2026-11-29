@@ -1,7 +1,6 @@
 ---
 layout: layouts/base.njk
 title: Notizie
-sottotitolo: Le attività, gli incontri e gli aggiornamenti della Fondazione Paulus.
 pagination:
   data: collections.notizie
   size: 12
@@ -12,7 +11,7 @@ permalink: "/notizie/{% if pagination.pageNumber > 0 %}pagina-{{ pagination.page
 <div class="contenitore pagina-testa">
   <nav class="briciole" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span>Notizie</nav>
   <h1>Notizie</h1>
-  <p>{{ sottotitolo }}</p>
+  {%- if sottotitolo %}<p>{{ sottotitolo }}</p>{% endif %}
 </div>
 <div class="contenitore" style="padding-bottom:80px">
   {%- if elenco.length %}
