@@ -80,3 +80,19 @@
     if (e.key === "ArrowRight") mostra(i + 1);
   });
 })();
+
+// Menu a tendina: apertura al clic (tastiera e touch), chiusura con Esc o clic fuori
+(function () {
+  var tendine = document.querySelectorAll('.menu-tendina');
+  tendine.forEach(function (t) {
+    var b = t.querySelector('button');
+    b.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var aperta = t.classList.toggle('aperta');
+      b.setAttribute('aria-expanded', aperta ? 'true' : 'false');
+    });
+  });
+  function chiudi() { tendine.forEach(function (t) { t.classList.remove('aperta'); t.querySelector('button').setAttribute('aria-expanded', 'false'); }); }
+  document.addEventListener('click', chiudi);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') chiudi(); });
+})();

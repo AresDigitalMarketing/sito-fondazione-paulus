@@ -2,9 +2,13 @@
   { url: "/", nome: "Home" },
   { url: "/chi-siamo/", nome: "Chi siamo" },
   { url: "/notizie/", nome: "Notizie" },
-  { url: "/documenti/", nome: "Documenti" },
+  { nome: "Documenti", sotto: [
+    { url: "/bilanci-e-verbali/", nome: "Bilanci e verbali" },
+    { url: "/materiali-informativi/", nome: "Materiali informativi" },
+    { url: "/legislazione/", nome: "Legislazione" },
+    { url: "/legge-124/", nome: "Legge 124/2017" }
+  ] },
   { url: "/report-attivita/", nome: "Report attività" },
-  { url: "/legge-124/", nome: "Legge 124/2017" },
   { url: "/fotogallery/", nome: "Fotogallery" }
 ] -%}
 {%- set titoloPagina = (title + " – " + site.nome) if title else (site.nome + " – Fondazione antiusura della Diocesi di Pozzuoli") -%}
@@ -71,7 +75,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <details class="menu-mobile">
       <summary aria-label="Apri il menu"><span></span><span></span><span></span></summary>
       <nav aria-label="Menu principale (mobile)">
-        {%- for v in menu %}<a href="{{ v.url }}"{% if page.url == v.url %} aria-current="page"{% endif %}>{{ v.nome }}</a>{% endfor %}<a href="/contatti/"{% if page.url == "/contatti/" %} aria-current="page"{% endif %}>Contatti</a>
+        {%- for v in menu %}{% if v.sotto %}<span class="menu-mobile-gruppo">{{ v.nome }}</span>{% for c in v.sotto %}<a class="menu-mobile-sotto" href="{{ c.url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.nome }}</a>{% endfor %}{% else %}<a href="{{ v.url }}"{% if page.url == v.url %} aria-current="page"{% endif %}>{{ v.nome }}</a>{% endif %}{% endfor %}<a href="/contatti/"{% if page.url == "/contatti/" %} aria-current="page"{% endif %}>Contatti</a>
       </nav>
     </details>
     <a class="marchio" href="/" aria-label="{{ site.nome }} – Home">
@@ -86,7 +90,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <nav class="menu" aria-label="Menu principale">
     <div class="contenitore">
       {%- for v in menu %}
+      {%- if v.sotto %}
+      {%- set attivo = false %}{% for c in v.sotto %}{% if page.url == c.url %}{% set attivo = true %}{% endif %}{% endfor %}
+      <div class="menu-tendina">
+        <button type="button" aria-haspopup="true" aria-expanded="false"{% if attivo %} aria-current="page"{% endif %}>{{ v.nome }}<svg aria-hidden="true" viewBox="0 0 10 6" width="10" height="6"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+        <div class="menu-tendina-voci">
+          {%- for c in v.sotto %}<a href="{{ c.url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.nome }}</a>{% endfor %}
+        </div>
+      </div>
+      {%- else %}
       <a href="{{ v.url }}"{% if page.url == v.url or (v.url != '/' and page.url.startsWith(v.url)) or (v.url == '/notizie/' and layout == 'layouts/articolo.njk') %} aria-current="page"{% endif %}>{{ v.nome }}</a>
+      {%- endif %}
       {%- endfor %}
     </div>
   </nav>

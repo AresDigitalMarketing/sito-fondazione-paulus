@@ -82,8 +82,8 @@ collections:
       - label: Sezione
         name: categoria
         widget: select
-        options: ["Fondazione", "Bilanci e verbali", "Materiali informativi", "Report attività"]
-        hint: "«Fondazione» = pagina Chi siamo; «Bilanci e verbali» e «Materiali informativi» = pagina Documenti; «Report attività» = pagina Report attività."
+        options: ["Fondazione", "Bilanci e verbali", "Materiali informativi", "Legislazione", "Report attività"]
+        hint: "Ogni sezione ha la sua pagina: «Fondazione» = Chi siamo; «Bilanci e verbali», «Materiali informativi» e «Legislazione» = le pagine del menu Documenti; «Report attività» = Report attività."
       - { label: File, name: file, widget: file }
       - { label: Mostra la data accanto al titolo, name: mostra_data, widget: boolean, default: false, required: false }
 
@@ -107,13 +107,30 @@ collections:
               - { label: Titolo (es. Comitato Etico), name: titolo, widget: string }
               - { label: Nomi, name: voci, widget: list, field: { label: Nome, name: voce, widget: string } }
           - { label: Titolo dell’elenco documenti, name: titolo_documenti, widget: string, required: false }
-      - label: Documenti
-        name: documenti_pagina
-        file: src/pagine/documenti.md
+      - label: Bilanci e verbali
+        name: bilanci_verbali
+        file: src/pagine/bilanci-e-verbali.md
         fields:
           - { label: Titolo, name: title, widget: string }
           - { label: Sottotitolo, name: sottotitolo, widget: text, required: false }
-          - { label: Testo (facoltativo), name: body, widget: markdown, required: false, hint: "I file si aggiungono dalla sezione Documenti." }
+          - { label: Titolo dell’elenco, name: titolo_documenti, widget: string, required: false }
+          - { label: Testo (facoltativo), name: body, widget: markdown, required: false, hint: "I file si aggiungono dalla sezione Documenti, scegliendo «Bilanci e verbali»." }
+      - label: Materiali informativi
+        name: materiali_informativi
+        file: src/pagine/materiali-informativi.md
+        fields:
+          - { label: Titolo, name: title, widget: string }
+          - { label: Sottotitolo, name: sottotitolo, widget: text, required: false }
+          - { label: Titolo dell’elenco, name: titolo_documenti, widget: string, required: false }
+          - { label: Testo (facoltativo), name: body, widget: markdown, required: false, hint: "I file si aggiungono dalla sezione Documenti, scegliendo «Materiali informativi»." }
+      - label: Legislazione
+        name: legislazione
+        file: src/pagine/legislazione.md
+        fields:
+          - { label: Titolo, name: title, widget: string }
+          - { label: Sottotitolo, name: sottotitolo, widget: text, required: false }
+          - { label: Titolo dell’elenco, name: titolo_documenti, widget: string, required: false }
+          - { label: Testo (facoltativo), name: body, widget: markdown, required: false, hint: "I file si aggiungono dalla sezione Documenti, scegliendo «Legislazione»." }
       - label: Report attività
         name: report
         file: src/pagine/report-attivita.md

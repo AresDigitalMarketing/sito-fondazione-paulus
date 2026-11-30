@@ -2,7 +2,9 @@
 // e ogni pagina mostra in fondo i documenti della sua sezione.
 const sezioni = {
   "chi-siamo": "Fondazione",
-  documenti: "Bilanci e verbali",
+  "bilanci-e-verbali": "Bilanci e verbali",
+  "materiali-informativi": "Materiali informativi",
+  legislazione: "Legislazione",
   "report-attivita": "Report attività",
 };
 
