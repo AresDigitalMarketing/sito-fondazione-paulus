@@ -20,7 +20,6 @@ organi:
       - Loredana Basile
       - Don Vincenzo Tiano
       - Dario Pinelli
-titolo_documenti: Statuto e riconoscimenti
 ---
 
 La Fondazione Paulus è una fondazione impegnata nella prevenzione dell’usura e nel sostegno alle famiglie e alle microimprese in difficoltà economica. È nata il 30 dicembre 2010 per iniziativa dell’allora Vescovo di Pozzuoli, Monsignor Gennaro Pascarella, con l’obiettivo di offrire strumenti concreti di aiuto a chi rischia di cadere nella trappola dell’indebitamento e dell’usura.

@@ -1,7 +1,7 @@
 // Pagine fisse: l'indirizzo è il nome del file (uguale a quello del vecchio sito)
 // e ogni pagina mostra in fondo i documenti della sua sezione.
 const sezioni = {
-  "chi-siamo": "Fondazione",
+  "statuto-e-riconoscimenti": "Fondazione",
   "bilanci-e-verbali": "Bilanci e verbali",
   "materiali-informativi": "Materiali informativi",
   legislazione: "Legislazione",

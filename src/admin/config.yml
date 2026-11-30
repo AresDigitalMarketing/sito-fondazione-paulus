@@ -83,7 +83,7 @@ collections:
         name: categoria
         widget: select
         options: ["Fondazione", "Bilanci e verbali", "Materiali informativi", "Legislazione", "Report attività"]
-        hint: "Ogni sezione ha la sua pagina: «Fondazione» = Chi siamo; «Bilanci e verbali», «Materiali informativi» e «Legislazione» = le pagine del menu Documenti; «Report attività» = Report attività."
+        hint: "Ogni sezione ha la sua pagina: «Fondazione» = Statuto e riconoscimenti; «Bilanci e verbali», «Materiali informativi» e «Legislazione» = le pagine del menu Documenti; «Report attività» = Report attività."
       - { label: File, name: file, widget: file }
       - { label: Mostra la data accanto al titolo, name: mostra_data, widget: boolean, default: false, required: false }
 
@@ -106,7 +106,14 @@ collections:
             fields:
               - { label: Titolo (es. Comitato Etico), name: titolo, widget: string }
               - { label: Nomi, name: voci, widget: list, field: { label: Nome, name: voce, widget: string } }
-          - { label: Titolo dell’elenco documenti, name: titolo_documenti, widget: string, required: false }
+      - label: Statuto e riconoscimenti
+        name: statuto_riconoscimenti
+        file: src/pagine/statuto-e-riconoscimenti.md
+        fields:
+          - { label: Titolo, name: title, widget: string }
+          - { label: Sottotitolo, name: sottotitolo, widget: text, required: false }
+          - { label: Titolo dell’elenco, name: titolo_documenti, widget: string, required: false }
+          - { label: Testo (facoltativo), name: body, widget: markdown, required: false, hint: "I file si aggiungono dalla sezione Documenti, scegliendo «Fondazione»." }
       - label: Bilanci e verbali
         name: bilanci_verbali
         file: src/pagine/bilanci-e-verbali.md
