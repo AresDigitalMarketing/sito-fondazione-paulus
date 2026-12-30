@@ -16,6 +16,15 @@ import markdownIt from "markdown-it";
 const md = markdownIt({ html: true, typographer: false });
 
 export default function (eleventyConfig) {
+  // Negli articoli la sezione «Fonti» (titoletto + elenco) viene riconosciuta da sola
+  // e mostrata chiusa (si apre al clic), con uno stile diverso dal corpo del testo.
+  eleventyConfig.addTransform("fonti", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(
+      /<h([23])([^>]*)>\s*Fonti\s*<\/h\1>\s*(<ul>[\s\S]*?<\/ul>)/g,
+      '<details class="fonti"><summary>Fonti</summary>$3</details>'
+    );
+  });
   eleventyConfig.addFilter("markdownInline", (t) => md.renderInline(String(t || "")));
   // File copiati così come sono
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
