@@ -1,5 +1,5 @@
 ---
-title: Fondazione Paulus, chiedere aiuto non è mai una debolezza
+title: 'Fondazione Paulus: chiedere aiuto non è mai una debolezza'
 url_pagina: chiedere-aiuto
 titolo_pagina: ''
 titolo_breve: ''
