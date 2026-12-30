@@ -1,12 +1,12 @@
 ---
 title: 'Fondazione Paulus: chiedere aiuto non è una debolezza'
-url_pagina: chiedere-aiuto
+url_pagina: chiedere-aiuto-non-è-una-debolezza
 titolo_pagina: ''
 titolo_breve: ''
 date: 2026-12-30
 image: /uploads/articoli/chiedere-aiuto-banner.jpg
 image_alt: 'Non sei solo. Chiedi aiuto. Contro l’usura, il coraggio di chiedere aiuto alle persone giuste è il primo passo. Assistenza sempre completamente gratuita: tel. 081 5269168, info@fondazionepaulus.it'
-excerpt: Intervento del Presidente della Fondazione Paulus Luigi Cuomo sulla prevenzione dell’usura.
+excerpt: "Dai numeri sul credito e sulle denunce agli strumenti di prevenzione disponibili: l'intervento del Presidente Luigi Cuomo su come uscire dalla solitudine e non cadere nella rete dell'usura."
 video: ''
 galleria: []
 ---
