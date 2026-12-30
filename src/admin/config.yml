@@ -85,6 +85,12 @@ collections:
         options: ["Fondazione", "Bilanci e verbali", "Materiali informativi", "Legislazione", "Report attività"]
         hint: "Ogni sezione ha la sua pagina: «Fondazione» = Statuto e riconoscimenti; «Bilanci e verbali», «Materiali informativi» e «Legislazione» = le pagine del menu Documenti; «Report attività» = Report attività."
       - { label: File, name: file, widget: file }
+      - label: Nome del file sul sito (facoltativo)
+        name: nome_file
+        widget: string
+        required: false
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Solo lettere minuscole, numeri e trattini, senza spazi (es. bilancio-2025)"]
+        hint: "Il nome con cui il file compare nell'indirizzo e con cui viene salvato da chi lo scarica, senza «.pdf». Esempio: scrivendo bilancio-2025 il file diventa www.fondazionepaulus.it/documenti/bilancio-2025.pdf. Lascia vuoto per usare il nome del file caricato. Il vecchio indirizzo continua a funzionare."
       - { label: Mostra la data accanto al titolo, name: mostra_data, widget: boolean, default: false, required: false }
 
   - name: pagine

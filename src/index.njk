@@ -61,7 +61,7 @@ permalink: /
     </div>
     <aside class="banner-colonna" aria-label="In evidenza">
       {%- for b in home.banner %}
-      <a class="banner" href="{{ b.link }}"{% if b.link | isPdf %} target="_blank" rel="noopener"{% endif %}>
+      <a class="banner" href="{{ b.link | linkFile(collections.documenti) }}"{% if b.link | isPdf %} target="_blank" rel="noopener"{% endif %}>
         <img src="{{ b.immagine }}" alt="{{ b.testo }}" loading="lazy" decoding="async">
       </a>
       {%- endfor %}

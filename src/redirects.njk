@@ -2,6 +2,10 @@
 permalink: /_redirects
 eleventyExcludeFromCollections: true
 ---
+# Nomi dei file scelti nel pannello («Nome del file sul sito»)
+{%- for d in collections.documenti %}{% if d.data.nome_file %}
+{{ d | docUrl }}  {{ d.data.file }}  200{% endif %}{% endfor %}
+
 # Vecchi indirizzi del sito WordPress → nuovi indirizzi
 /legge-04-08-2017-n-124/  /legge-124/  301
 /dove-siamo/              /contatti/   301

@@ -66,6 +66,20 @@ export default function (eleventyConfig) {
     return m ? m[1] : "";
   });
   eleventyConfig.addFilter("isPdf", (f) => /\.pdf($|\?)/i.test(f || ""));
+  // Indirizzo pubblico di un documento: quello scelto nel pannello («Nome del file sul sito»), se c'è
+  const docUrl = (d) => {
+    const f = (d && d.data && d.data.file) || "";
+    const ind = d && d.data && typeof d.data.nome_file === "string" && d.data.nome_file;
+    if (!ind) return f;
+    const ext = (f.match(/\.([a-z0-9]+)(?:$|\?)/i) || [, "pdf"])[1].toLowerCase();
+    return `/documenti/${String(ind).trim()}.${ext}`;
+  };
+  eleventyConfig.addFilter("docUrl", docUrl);
+  // Dato l'indirizzo di un file, restituisce quello personalizzato del documento corrispondente
+  eleventyConfig.addFilter("linkFile", (file, docs) => {
+    const d = (docs || []).find((x) => x.data.file === file);
+    return d ? docUrl(d) : file;
+  });
   eleventyConfig.addFilter("estensione", (f) => {
     const m = String(f || "").match(/\.([a-z0-9]+)($|\?)/i);
     return m ? m[1].toUpperCase() : "FILE";
