@@ -1,5 +1,5 @@
 ---
-title: Prevenzione all’usura, altri 100.000 euro alla Fondazione Paulus
+title: Prevenzione all’usura, altri 100.000 € alla Fondazione Paulus
 url_pagina: prevenzione-usura
 titolo_pagina: ''
 titolo_breve: ''
