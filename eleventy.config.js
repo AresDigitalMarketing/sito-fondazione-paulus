@@ -16,6 +16,8 @@ import markdownIt from "markdown-it";
 const md = markdownIt({ html: true, typographer: false });
 
 export default function (eleventyConfig) {
+  // Un semplice «a capo» scritto nel pannello diventa un a capo anche sul sito
+  eleventyConfig.amendLibrary("md", (lib) => lib.set({ breaks: true }));
   // Negli articoli la sezione «Fonti» (titoletto + elenco) viene riconosciuta da sola
   // e mostrata chiusa (si apre al clic), con uno stile diverso dal corpo del testo.
   eleventyConfig.addTransform("fonti", function (content) {
