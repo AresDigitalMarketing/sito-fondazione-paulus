@@ -38,7 +38,7 @@ permalink: /
       {%- if ultime.length %}
       {%- set n = ultime[0] %}
       <a class="notizia-grande" href="{{ n.url }}">
-        {{ s.immagine(n.data.image, n.data.image_alt or "", "notizia-grande-img") }}
+        {{ s.immagine(n.data.image, n.data.image_alt or "", "notizia-grande-img", n.data.foto_posizione) }}
         <div class="notizia-grande-corpo">
           <time class="scheda-data" datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time>
           <span class="notizia-grande-titolo">{{ n.data.title }}</span>
@@ -49,7 +49,7 @@ permalink: /
       <div class="notizie-altre">
         {%- for n in ultime %}{% if not loop.first %}
         <a class="notizia-riga" href="{{ n.url }}">
-          {{ s.immagine(n.data.image, "", "notizia-riga-img") }}
+          {{ s.immagine(n.data.image, "", "notizia-riga-img", n.data.foto_posizione) }}
           <span>
             <time class="scheda-data" datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time>
             <b>{{ n.data.title }}</b>

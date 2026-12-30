@@ -1,6 +1,6 @@
-{%- macro immagine(src, alt, classe="scheda-img") -%}
+{%- macro immagine(src, alt, classe="scheda-img", posizione="") -%}
 {%- if src -%}
-<img class="{{ classe }}" src="{{ src }}" alt="{{ alt }}" loading="lazy" decoding="async">
+<img class="{{ classe }}" src="{{ src }}" alt="{{ alt }}"{% if posizione %} style="object-position: {{ posizione }}"{% endif %} loading="lazy" decoding="async">
 {%- else -%}
 <div class="{{ classe }} vuota"><img src="/assets/img/logo-paulus.webp" alt=""></div>
 {%- endif -%}
@@ -8,7 +8,7 @@
 
 {%- macro notizia(n) -%}
 <a class="scheda" href="{{ n.url }}">
-  {{ immagine(n.data.image, n.data.image_alt or "") }}
+  {{ immagine(n.data.image, n.data.image_alt or "", "scheda-img", n.data.foto_posizione) }}
   <div class="scheda-corpo">
     <time class="scheda-data" datetime="{{ n.date | dataIso }}">{{ n.date | dataIt }}</time>
     <span class="scheda-titolo">{{ n.data.titolo_breve or n.data.title }}</span>
