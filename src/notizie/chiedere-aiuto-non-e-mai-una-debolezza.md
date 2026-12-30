@@ -36,15 +36,12 @@ Per questo dico a chi è in difficoltà: **non aspettare di essere con l’acqua
 ## Gli strumenti che esistono (e che spesso non si conoscono)
 
 **Prevenzione, senza bisogno di denunciare**
-
 La riforma del Fondo per la prevenzione dell’usura (L. 108/1996, decreto ministeriale del 27 febbraio 2026) prevede due canali: i Confidi assistono le piccole e medie imprese con garanzie sulle operazioni di finanziamento (fino all’80% e fino a 150.000 euro) e con prestiti propri fino a 40.000 euro; le fondazioni e le associazioni antiusura sostengono famiglie e persone fisiche con ascolto gratuito, consulenza sul debito e garanzie. Le regole sono precise (anzianità dell’impresa, bilancio, polizza catastrofale) ed è proprio per questo che conviene farsi guidare.
 
 **Per chi è già vittima di usura**
-
 Dopo la denuncia all’autorità giudiziaria, si può richiedere, attraverso la piattaforma STEP, il mutuo a tasso zero fino a dieci anni dal Fondo di solidarietà del Viminale. In ogni Prefettura c’è un referente dedicato, accanto alle associazioni iscritte agli albi prefettizi.
 
 **Una tutela che oggi è più forte**
-
 Le Sezioni Unite della Cassazione (sentenza n. 18983/2017) hanno riconosciuto che, in presenza dei requisiti, il beneficio è un diritto soggettivo, tutelabile davanti al giudice ordinario.
 
 ## Informare di più, informare meglio e informare sempre
